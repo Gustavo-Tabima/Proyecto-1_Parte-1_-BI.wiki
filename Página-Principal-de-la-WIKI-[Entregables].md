@@ -12,4 +12,4 @@ Presentación Final: https://docs.google.com/presentation/d/1clXnRNzA_YByJJz03o9
 
 Notebook del Proyecto: https://colab.research.google.com/drive/16KsAEj0884hR7IyeXNiDqWLYg3Dl-SWh?usp=sharing
 
-Video:
+Video:https://youtu.be/dOAKvo7SX30
